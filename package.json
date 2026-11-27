@@ -1,0 +1,46 @@
+{
+  "name": "appointed",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c yellow,green \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:emulator": "concurrently -k -n api,web,firebase \"npm:dev:api\" \"nuxt dev --dotenv emulator.env\" \"tsx scripts/emulators.ts emulators:start\"",
+    "dev:web": "nuxt dev",
+    "dev:api": "tsx watch --include \"api/data/*.json\" api/index.ts",
+    "start:api": "tsx api/index.ts",
+    "build": "tsx scripts/build.ts",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "typecheck:api": "tsc -p api",
+    "test": "vitest run --exclude tests/firebase.test.ts",
+    "test:firebase": "tsx scripts/emulators.ts emulators:exec \"vitest run tests/firebase.test.ts\"",
+    "test:api": "vitest run api",
+    "test:stores": "vitest run tests --exclude tests/firebase.test.ts",
+    "generate:catalog": "tsx scripts/generate-catalog.ts",
+    "seed:emulator": "tsx scripts/seed-emulator.ts",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/fonts": "^1.2.2",
+    "@pinia/nuxt": "^1.0.4",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "nuxt": "^3.21.11",
+    "pinia": "^4.1.1",
+    "vue": "^3.5.48",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.12",
+    "concurrently": "^10.1.0",
+    "firebase-tools": "^16.0.1",
+    "tsx": "^4.23.16",
+    "typescript": "5.9",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.4"
+  }
+}
