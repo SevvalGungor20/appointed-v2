@@ -1,0 +1,57 @@
+[
+  {
+    "handle": "appointed",
+    "name": "Appointed",
+    "description": "Cloth-covered planners, notebooks, and paper goods."
+  },
+  {
+    "handle": "sakura",
+    "name": "Sakura",
+    "description": "Archival ink pens for fine lines and small handwriting."
+  },
+  {
+    "handle": "zebra",
+    "name": "Zebra",
+    "description": "Pens and soft-colored highlighters for daily notes."
+  },
+  {
+    "handle": "delfonics",
+    "name": "Delfonics",
+    "description": "Simple stationery with warm materials."
+  },
+  {
+    "handle": "marvy-uchida",
+    "name": "Marvy Uchida",
+    "description": "Slim pens in a long list of colors."
+  },
+  {
+    "handle": "blackwing",
+    "name": "Blackwing",
+    "description": "Graphite pencils for writers, artists, and musicians."
+  },
+  {
+    "handle": "marks",
+    "name": "Mark's",
+    "description": "Design-minded pens and paper accessories."
+  },
+  {
+    "handle": "bombabird",
+    "name": "Bombabird",
+    "description": "Hand-shaped ceramics for the desk and kitchen."
+  },
+  {
+    "handle": "kestrel-pen-co",
+    "name": "Kestrel Pen Co.",
+    "description": "Writing tools and brass desk pieces. A sample brand invented for this student project."
+  },
+  {
+    "handle": "quiet-hours-press",
+    "name": "Quiet Hours Press",
+    "description": "Journals, cards, and calendars. A sample brand invented for this student project."
+  },
+  {
+    "handle": "linden-and-loom",
+    "name": "Linden & Loom",
+    "description": "Linen, stoneware, and glass for the desk. A sample brand invented for this student project."
+  }
+]
