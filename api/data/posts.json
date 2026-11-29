@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "comparing-the-2027-planner-formats",
+    "title": "2027 Planners, Side by Side",
+    "category": "Product Spotlight",
+    "excerpt": "Daily, weekly, or monthly? A side-by-side look at each 2027 layout and the kind of week it suits best.",
+    "image": "/images/content/blog-planner-formats.svg",
+    "publishedAt": "2026-09-16",
+    "blocks": [
+      { "type": "text", "paragraphs": ["The best planner is the one you still open in March. Before you pick a color, look at how much room each format gives a single day, because that decides whether the page feels useful or empty."] },
+      { "type": "table", "heading": "At a glance", "columns": ["Format", "Size", "Best for"], "rows": [
+        ["Year Task Planner", "7.5” × 9.5”", "Task lists alongside a full week"],
+        ["Weekly Task Planner", "9.5” × 7.5”", "Seeing the whole week on one desk pad"],
+        ["Daily Planner", "5.63” × 8.75”", "Busy days that need a page of their own"],
+        ["Monthly Planner", "8” × 10”", "Deadlines and the big picture"],
+        ["Compact Binder Planner", "7.25” × 9”", "Rearranging and adding pages"]
+      ] },
+      { "type": "text", "heading": "Start with your busiest day", "paragraphs": ["Think of last week's fullest day and count what you had to remember. More than ten items usually means a daily page. Fewer than five, and a weekly spread will hold everything without waste."] },
+      { "type": "text", "heading": "Then think about where it lives", "paragraphs": ["A planner that stays on a desk can be wide and open flat. One that travels should be small enough that you never leave it behind."], "link": { "label": "Take the planner quiz", "to": "/planner-quiz" } },
+      { "type": "products", "heading": "The 2027 Collection", "handles": ["2027-year-task-planner", "2027-weekly-task-planner", "2027-daily-planner", "2027-monthly-planner", "2027-compact-binder-planner"] }
+    ]
+  },
+  {
+    "slug": "what-kind-of-planner-are-you",
+    "title": "Find Your Planning Style",
+    "category": "Productivity",
+    "excerpt": "Hour-by-hour scheduler, list maker, or big-picture thinker. Find your style, then the page that fits it.",
+    "image": "/images/content/blog-planner-type.svg",
+    "publishedAt": "2026-09-14",
+    "blocks": [
+      { "type": "text", "paragraphs": ["Most people don't fail at planning. They use a layout made for someone else. See which of these sounds like you."] },
+      { "type": "cards", "items": [
+        { "title": "The Scheduler", "text": "Your day has a shape, and you like to see it. Look for a page per day with room for hours." },
+        { "title": "The List Maker", "text": "Crossing things off is half the fun. Look for a weekly view with generous task space." },
+        { "title": "The Big-Picture Thinker", "text": "You plan in seasons and deadlines. A monthly spread keeps everything in sight." }
+      ] },
+      { "type": "text", "heading": "Somewhere in between?", "paragraphs": ["Plenty of people pair two tools: a wall calendar for the year and a notepad for today. Our quiz takes about a minute and suggests a format based on how you work."], "link": { "label": "Start the quiz", "to": "/planner-quiz" } }
+    ]
+  },
+  {
+    "slug": "how-to-use-the-weekly-task-planner",
+    "title": "A Monday Routine for the Weekly Task Planner",
+    "category": "Product Spotlight",
+    "excerpt": "A simple Monday routine that keeps your appointments and your to-dos on the same page.",
+    "image": "/images/content/blog-weekly-planner.svg",
+    "publishedAt": "2026-09-28",
+    "blocks": [
+      { "type": "text", "paragraphs": ["The Weekly Task Planner sits flat on a desk, so it works best as the one page you glance at all day. Here is a way to set it up in ten minutes."] },
+      { "type": "cards", "numbered": true, "items": [
+        { "title": "Write what's fixed", "text": "Meetings, pickups, and deadlines go in first. They show you how much time is really left." },
+        { "title": "Choose three priorities", "text": "Pick the tasks that would make the week a success, and give each one a day." },
+        { "title": "Leave a gap", "text": "Keep one afternoon empty. Something will move into it." }
+      ] },
+      { "type": "text", "heading": "Close the week", "paragraphs": ["On Friday, carry unfinished tasks forward by hand. If you don't want to write one again, it may not need doing."] },
+      { "type": "products", "heading": "On the Desk", "handles": ["2027-weekly-task-planner", "weekly-task-pad", "micron-pen", "mildliner-highlighter"] }
+    ]
+  },
+  {
+    "slug": "how-to-color-code-your-planner",
+    "title": "How to Color-Code Your Planner",
+    "category": "Productivity",
+    "excerpt": "Four colors, one key, and a rule for when to stop. A system you can keep up with.",
+    "image": "/images/content/blog-color-code.svg",
+    "publishedAt": "2026-08-05",
+    "blocks": [
+      { "type": "text", "paragraphs": ["Color helps when it answers a question at a glance: is this week mostly work, or mostly home? It stops helping when you need a legend to read your own handwriting."] },
+      { "type": "table", "heading": "A starter key", "columns": ["Color", "Use it for"], "rows": [["Blue", "Work"], ["Green", "Home and errands"], ["Pink", "People: birthdays, dinners, calls"], ["Yellow", "Anything with a deadline"]] },
+      { "type": "text", "heading": "Keep it small", "paragraphs": ["Stay at four colors for the first month. Write the key inside the front cover, and highlight after you write, not before, so the pen always comes first."] },
+      { "type": "products", "heading": "Color, Sorted", "handles": ["mildliner-highlighter", "le-pen-new-colorways", "micron-pen", "adhesive-cube"] }
+    ]
+  },
+  {
+    "slug": "a-mid-year-goal-refresh",
+    "title": "Halfway There: A Short Goal Check",
+    "category": "Productivity",
+    "excerpt": "Half the year is still ahead. A short review to keep what matters and let the rest go.",
+    "image": "/images/content/blog-mid-year.svg",
+    "publishedAt": "2026-06-22",
+    "blocks": [
+      { "type": "text", "paragraphs": ["January goals are guesses. By June you know much more about your year, which makes it a better time to plan."] },
+      { "type": "cards", "numbered": true, "items": [
+        { "title": "Look back", "text": "Page through the last six months and mark what went well, including things you never planned." },
+        { "title": "Cross out", "text": "Drop any goal you no longer want. That's a decision, not a failure." },
+        { "title": "Rewrite", "text": "Turn what's left into one next step each, with a date beside it." }
+      ] },
+      { "type": "text", "paragraphs": ["An undated planner makes a fresh start easier, since nothing is wasted if you begin in July."], "link": { "label": "See the undated Monthly Planner", "to": "/products/undated-monthly-planner" } }
+    ]
+  },
+  {
+    "slug": "slow-productivity",
+    "title": "Slow Productivity: Focus Through Paper",
+    "category": "Productivity",
+    "excerpt": "Why writing by hand can make a full day feel calmer, and three small ways to try it.",
+    "image": "/images/content/blog-slow.svg",
+    "publishedAt": "2026-06-18",
+    "blocks": [
+      { "type": "text", "paragraphs": ["A notebook has no notifications. That sounds obvious, but it's the reason an hour with one feels different from an hour on a screen."] },
+      { "type": "text", "heading": "Do fewer things at once", "paragraphs": ["Write one task at the top of a page and work only on that page. When another idea arrives, note it in the margin and carry on."] },
+      { "type": "text", "heading": "Begin and end offline", "paragraphs": ["Try five minutes of writing before your first message of the day and five after the last. It gives the day clear edges."] },
+      { "type": "text", "heading": "Let it be messy", "paragraphs": ["The point of the page is to think, not to look good. Nobody else has to read it."] },
+      { "type": "products", "heading": "Tools for Slower Days", "handles": ["hardcover-journal", "the-notebook", "delfonics-wood-ballpoint-pen", "habit-tracker"] }
+    ]
+  },
+  {
+    "slug": "teacher-planning-tips",
+    "title": "Teacher Planning Tips for the Year Ahead",
+    "category": "Organization",
+    "excerpt": "Lesson blocks, grading days, and a page for everything students say that you want to remember.",
+    "image": "/images/content/blog-teacher.svg",
+    "publishedAt": "2026-05-06",
+    "blocks": [
+      { "type": "text", "paragraphs": ["School years start in the middle of everyone else's calendar. An academic planner follows your year, so the first page is the first week of class."] },
+      { "type": "text", "heading": "Plan the grading, not only the teaching", "paragraphs": ["When you schedule an assignment, schedule the evening you'll mark it too. If that evening is already full, move the due date."] },
+      { "type": "text", "heading": "Keep one good-things page", "paragraphs": ["Write down a sentence each week that made you smile. You'll want it in February."], "link": { "label": "About our student and educator discount", "to": "/pages/appointed-edu" } }
+    ]
+  },
+  {
+    "slug": "how-to-reach-your-reading-goal",
+    "title": "How to Reach Your Reading Goal",
+    "category": "The Appointed List",
+    "excerpt": "Forget the number of books. A reading log works better when it tracks days instead.",
+    "image": "/images/content/blog-reading.svg",
+    "publishedAt": "2026-03-20",
+    "blocks": [
+      { "type": "text", "paragraphs": ["Counting books rewards short ones. Counting days rewards the habit, which is what you were after."] },
+      { "type": "cards", "numbered": true, "items": [
+        { "title": "Pick a place", "text": "Same chair, same time. Leave the book there so it's waiting for you." },
+        { "title": "Read ten pages", "text": "Small enough for a tired evening. Most nights you'll go further." },
+        { "title": "Log one line", "text": "Date, title, and a thought. In a year you'll have a diary you didn't know you were writing." }
+      ] },
+      { "type": "products", "heading": "For the Reader", "handles": ["hardcover-journal", "brass-page-markers", "habit-tracker", "classic-no-2-pencil"] }
+    ]
+  },
+  {
+    "slug": "spring-clean-your-desk",
+    "title": "Spring Clean Your Desk",
+    "category": "Organization",
+    "excerpt": "A twenty-minute reset: clear the surface, choose what comes back, and give paper a home.",
+    "image": "/images/content/blog-desk.svg",
+    "publishedAt": "2026-03-10",
+    "blocks": [
+      { "type": "text", "paragraphs": ["Set a timer for twenty minutes and take everything off your desk. Yes, everything."] },
+      { "type": "text", "heading": "Let things earn their place", "paragraphs": ["Bring back only what you used this week. The rest goes in a drawer. If it's still there next season, you can give it away."] },
+      { "type": "text", "heading": "One spot for loose notes", "paragraphs": ["Scraps pile up because they have nowhere to go. A single pad within reach fixes most of it. At the end of the day, copy what matters into your planner and recycle the page."] },
+      { "type": "products", "heading": "Desk Essentials", "handles": ["adhesive-cube", "lined-office-notepad", "appointed-daily-task-pad", "weekly-task-pad"] }
+    ]
+  }
+]

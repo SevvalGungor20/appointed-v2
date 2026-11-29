@@ -1,0 +1,356 @@
+[
+  {
+    "path": "/pages/about-us",
+    "title": "Our Story",
+    "description": "How Appointed makes American-made notebooks, planners, and desk goods.",
+    "eyebrow": "About Appointed",
+    "intro": "Paper goods made carefully in the United States, designed to be used every day and kept for years.",
+    "image": "/images/content/about-studio.svg",
+    "blocks": [
+      { "type": "text", "heading": "Made here, start to finish", "paragraphs": ["We stay close to every step of production. That lets us choose better materials, work with American suppliers, and make things that hold up to daily use."] },
+      { "type": "split", "heading": "Paper with a lighter footprint", "paragraphs": ["About two thirds of the energy behind our paper is renewable, much of it produced at the mill itself. The paper is free of acid and chlorine, which is kinder to waterways."], "image": "/images/content/about-paper.svg", "imageAlt": "Sheets of Appointed paper" },
+      { "type": "split", "heading": "Bookcloth that lasts", "paragraphs": ["Our covers use American-made bookcloth, most of it pure cotton. A water-resistant finish helps it shrug off spills and busy bags."], "image": "/images/content/about-bookcloth.svg", "imageAlt": "Rolls of colored bookcloth", "reverse": true },
+      { "type": "split", "heading": "Packaging without the waste", "paragraphs": ["Orders ship in recyclable materials from renewable sources. We've removed single-use plastic wherever we could."], "image": "/images/content/about-packaging.svg", "imageAlt": "Appointed order packed in recyclable paper" },
+      { "type": "cards", "heading": "Along the Way", "items": [
+        { "title": "2015", "text": "A Kickstarter campaign for one well-made notebook turns into a company." },
+        { "title": "2016", "text": "The first D.C. Workbook starts our giving program for local nonprofits." },
+        { "title": "2018", "text": "The Year Task Planner arrives and becomes a yearly favorite." },
+        { "title": "2025", "text": "Production moves from Washington, D.C. to a larger home in New York State." }
+      ] },
+      { "type": "products", "heading": "Signature Products", "collection": "best-sellers" }
+    ]
+  },
+  {
+    "path": "/pages/careers",
+    "title": "Careers",
+    "description": "Join the small team behind Appointed.",
+    "intro": "We're a small team that cares about useful, well-made things.",
+    "blocks": [
+      { "type": "text", "heading": "How we work", "paragraphs": ["People here take their craft seriously and help each other out. Roles range from production and fulfillment to design and customer care."] },
+      { "type": "text", "heading": "Open roles", "paragraphs": ["There are no open roles in this student demo. The original store lists current positions on its own careers page."], "link": { "label": "Get in touch", "to": "/pages/contact" } }
+    ]
+  },
+  {
+    "path": "/pages/partnerships",
+    "title": "Partnerships",
+    "description": "Creator collaborations, events, and nonprofit partnerships.",
+    "intro": "Planning an event, a collaboration, or a donation request? Please write at least eight weeks ahead.",
+    "blocks": [
+      { "type": "faq", "groups": [
+        { "title": "Brands & Creators", "items": [
+          { "question": "Do you work with content creators?", "answer": "Yes. We often share products with creators whose work fits ours. Send us a message with a link to your channel.", "link": { "label": "Contact us", "to": "/pages/contact" } },
+          { "question": "Can I get high-resolution product photos?", "answer": "Tell us which products you need and where the images will appear, and our team will reply." }
+        ] },
+        { "title": "Nonprofits", "items": [
+          { "question": "How do we become a giving partner?", "answer": "Each year we choose a new organization focused on education.", "link": { "label": "About Appointed Gives Back", "to": "/pages/giveback-community" } },
+          { "question": "Do you donate products?", "answer": "Sometimes. Requests need eight weeks' notice, and events in the Washington, D.C. area come first." }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/faqs",
+    "title": "Appointed FAQs",
+    "description": "Answers about shipping, returns, planners, products, and rewards.",
+    "blocks": [
+      { "type": "faq", "groups": [
+        { "title": "Shipping & Returns", "items": [
+          { "question": "When will my order ship?", "answer": "Most orders leave our facility in three to six business days. Monogrammed pieces take a day longer. Everything in an order ships together." },
+          { "question": "How much is shipping?", "answer": "Standard U.S. shipping is free on orders of $75 or more. Below that, the cost depends on your order total and is shown in your bag and at checkout." },
+          { "question": "Is there a faster option?", "answer": "Yes. Choose Express at checkout for two-business-day delivery." },
+          { "question": "What can I return?", "answer": "Unused items can come back within 14 days of delivery. Monogrammed and custom pieces are final sale.", "link": { "label": "Read the return policy", "to": "/policies/refund-policy" } },
+          { "question": "Can I exchange something?", "answer": "Unused U.S. orders without a monogram can be exchanged within 14 days. Write to us with your order number and the item you'd like instead.", "link": { "label": "Contact us", "to": "/pages/contact" } }
+        ] },
+        { "title": "Orders", "items": [
+          { "question": "Where can I see my orders?", "answer": "Orders you place while signed in are saved to your account.", "link": { "label": "Go to your orders", "to": "/account/orders" } },
+          { "question": "Can I change an order after placing it?", "answer": "Orders go to our team right away, so we can't edit them once they're confirmed." },
+          { "question": "Will the recipient of a gift see the price?", "answer": "No. Packing slips never show prices." },
+          { "question": "Do you offer volume discounts?", "answer": "Yes, starting at 50 of the same item.", "link": { "label": "Custom & Volume", "to": "/pages/custom-volume" } },
+          { "question": "Can I combine discount codes?", "answer": "One code can be used per order." }
+        ] },
+        { "title": "Planners", "items": [
+          { "question": "Which planner is right for me?", "answer": "Our quiz suggests a format in about a minute.", "link": { "label": "Take the quiz", "to": "/planner-quiz" } },
+          { "question": "How do the 2027 formats differ?", "answer": "Mainly in size and in how much space each day gets. We compare them side by side on the blog.", "link": { "label": "Compare formats", "to": "/blog/comparing-the-2027-planner-formats" } },
+          { "question": "When do new planners come out?", "answer": "Twice a year: academic-year planners in spring, and calendar-year planners in early fall." }
+        ] },
+        { "title": "Product Information", "items": [
+          { "question": "Where are your products made?", "answer": "In our New York State facility, mostly with materials from American companies." },
+          { "question": "How does monogramming work?", "answer": "Choose Add Monogram on the product page and enter up to three characters." },
+          { "question": "What's the difference between The Notebook and The Workbook?", "answer": "Size, mostly. The Notebook is 7.5” × 9.5” and comes in more colors. The Workbook is a more portable 6.5” × 8.5”.", "link": { "label": "Take the notebook quiz", "to": "/notebook-quiz" } },
+          { "question": "How do I care for my notebook?", "answer": "A damp cloth is usually all you need.", "link": { "label": "Care & Repairs", "to": "/pages/care-repairs" } }
+        ] },
+        { "title": "Appointed Rewards", "items": [
+          { "question": "Is it free to join?", "answer": "Yes. All you need is an account.", "link": { "label": "How rewards work", "to": "/pages/rewards" } },
+          { "question": "Can I use points with another discount?", "answer": "No. A reward can't be combined with other promotions." }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/contact",
+    "title": "Get in Touch",
+    "description": "Send Appointed a message about an order, a product, or a project.",
+    "intro": "A question about an order or a product? Send us a note. For shipping and returns, the FAQ may be quicker.",
+    "blocks": [
+      { "type": "contact" }
+    ]
+  },
+  {
+    "path": "/pages/accessibility",
+    "title": "Accessibility",
+    "description": "How this site approaches accessibility.",
+    "blocks": [
+      { "type": "text", "paragraphs": ["We want everyone to be able to browse and shop here. We use the Web Content Accessibility Guidelines (WCAG), levels A and AA, as our goal."] },
+      { "type": "text", "heading": "What to expect", "paragraphs": ["Pages can be used with a keyboard, form errors are announced to screen readers, images that carry meaning have descriptions, and motion is reduced if your device asks for it."] },
+      { "type": "text", "heading": "Found a problem?", "paragraphs": ["Tell us the page address and what went wrong, and we'll look into it."], "link": { "label": "Report an issue", "to": "/pages/contact" } }
+    ]
+  },
+  {
+    "path": "/pages/inclusivity",
+    "title": "Inclusivity",
+    "description": "Appointed is for everyone.",
+    "intro": "Appointed is for everyone.",
+    "blocks": [
+      { "type": "text", "paragraphs": ["Appointed was founded by an Asian American woman, and inclusion has been part of the company from the beginning. It shapes who we hire, who we buy from, and who we partner with.", "Different backgrounds and points of view make our work better. We also support change outside our walls by working with nonprofits."], "link": { "label": "See how we give back", "to": "/pages/giveback-community" } }
+    ]
+  },
+  {
+    "path": "/pages/care-repairs",
+    "title": "Care & Repairs",
+    "description": "Simple ways to keep Appointed notebooks and planners looking new.",
+    "blocks": [
+      { "type": "split", "heading": "Made to be kept", "paragraphs": ["Good materials last longer with a little attention. Most care takes a cloth, some water, and a minute."], "image": "/images/content/care.svg", "imageAlt": "Appointed notebook being cared for by hand" },
+      { "type": "faq", "groups": [
+        { "title": "Covers", "items": [
+          { "question": "Bookcloth", "answer": "Wipe gently with a damp cloth and let it dry fully before you put it away. The finish resists water and everyday wear." },
+          { "question": "Leather-like covers", "answer": "Use a well-wrung cloth with warm water and a drop of dish soap, then wipe again with clean water." }
+        ] },
+        { "title": "Bindings", "items": [
+          { "question": "Bent wire binding", "answer": "Ease the wire back into place with your fingers. Go slowly, a little at a time." },
+          { "question": "Stiff hardcover binding", "answer": "Open the book in the middle and press down lightly. Repeat with small sections on either side until it lies flat." },
+          { "question": "Creased ribbon", "answer": "Press it flat with an iron on low heat." }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/wholesale",
+    "title": "Appointed Wholesale",
+    "description": "Stock Appointed paper goods in your shop.",
+    "intro": "Independent shops are a big part of how people find us. Here's how to carry Appointed.",
+    "blocks": [
+      { "type": "cards", "heading": "How It Works", "numbered": true, "items": [
+        { "title": "Apply", "text": "Tell us about your shop and the products you're interested in." },
+        { "title": "Order", "text": "The first order starts at $300, with at least six of each product." },
+        { "title": "Restock", "text": "Orders usually ship within four to seven business days." }
+      ] },
+      { "type": "faq", "groups": [
+        { "title": "Accounts", "items": [
+          { "question": "Can online shops apply?", "answer": "Yes, both online and physical retailers are welcome." },
+          { "question": "Do you sell on consignment?", "answer": "No, not at the moment." },
+          { "question": "Can I order samples?", "answer": "Yes. Samples are sold at the wholesale price plus shipping." }
+        ] },
+        { "title": "Shipping", "items": [
+          { "question": "Do you drop ship?", "answer": "Not for wholesale orders." },
+          { "question": "I need my order by a certain date.", "answer": "Write to us at least a week ahead and we'll do our best.", "link": { "label": "Contact us", "to": "/pages/contact" } }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/custom-volume",
+    "title": "Custom & Volume",
+    "description": "Custom notebooks, monograms, and volume pricing for teams and events.",
+    "eyebrow": "For teams and events",
+    "intro": "Notebooks and planners with your logo or your team's initials, made in the United States.",
+    "image": "/images/content/custom.svg",
+    "blocks": [
+      { "type": "cards", "heading": "Three Ways to Order", "items": [
+        { "title": "Volume", "text": "50 or more of the same item. The more you order, the lower the price, and you can add monograms." },
+        { "title": "Custom", "text": "Your logo foil-stamped on our best-selling products. Starts at 50 pieces." },
+        { "title": "Fully custom", "text": "Choose foil and wire colors and plan the details with our team." }
+      ] },
+      { "type": "split", "heading": "See the colors first", "paragraphs": ["Our swatch book shows every cover material, so you can match your brand before you order."], "image": "/images/content/swatches.svg", "imageAlt": "Swatch book of Appointed cover colors", "link": { "label": "Ask for a swatch book", "to": "/pages/contact" } },
+      { "type": "cards", "heading": "How It Works", "numbered": true, "items": [
+        { "title": "Choose", "text": "Pick a product and a color." },
+        { "title": "Personalize", "text": "Send your logo or list of initials and approve a proof." },
+        { "title": "Finish", "text": "Add gift wrap or a printed note, and tell us where to ship." }
+      ] },
+      { "type": "faq", "groups": [
+        { "title": "Timing & Minimums", "items": [
+          { "question": "How long does it take?", "answer": "Volume orders take about five to seven business days. Custom orders take four to six weeks." },
+          { "question": "Can you rush an order?", "answer": "Often, for an extra 20% of the order cost. Ask us first." }
+        ] },
+        { "title": "Proofs & Artwork", "items": [
+          { "question": "Which logo files work?", "answer": "SVG is best. JPG, PNG, and BMP files work too." },
+          { "question": "Can I change my order after approving the proof?", "answer": "No. Approved orders go straight into production, so please check spelling carefully." }
+        ] },
+        { "title": "Shipping & Payment", "items": [
+          { "question": "Can you ship to each recipient?", "answer": "Yes, for $10 per address. We can include a printed note for $1 each." },
+          { "question": "Can I use a discount code?", "answer": "No. Volume prices are already reduced, and custom pieces can't be returned." }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/giveback-community",
+    "title": "Appointed Gives Back",
+    "description": "Limited editions that support nonprofit partners.",
+    "eyebrow": "For the community",
+    "intro": "Some of our products support organizations that make life better close to home.",
+    "blocks": [
+      { "type": "split", "heading": "It started with one workbook", "paragraphs": ["In 2016 we made a D.C. Workbook to support our neighbors in Washington. Since then the program has grown to include notebooks, journals, and notepads, each tied to a partner."], "image": "/images/content/giveback.svg", "imageAlt": "Appointed Gives Back notebooks" },
+      { "type": "text", "heading": "Our partners", "paragraphs": ["Past editions have supported groups including Girls on the Run-DC, City Blossoms, and World Central Kitchen. Every year we look for a new partner that works in education."], "link": { "label": "Suggest an organization", "to": "/pages/contact" } },
+      { "type": "products", "heading": "Signature Products", "collection": "notebooks-journals" }
+    ]
+  },
+  {
+    "path": "/pages/rewards",
+    "title": "Appointed Rewards",
+    "description": "Earn points when you shop and use them on your next order.",
+    "eyebrow": "Sign up & save",
+    "intro": "Join for free, earn points when you shop, and spend them on your next order.",
+    "image": "/images/content/rewards.svg",
+    "blocks": [
+      { "type": "cards", "heading": "How It Works", "numbered": true, "items": [
+        { "title": "Join", "text": "Create a free account.", "link": { "label": "Create an account", "to": "/account/register" } },
+        { "title": "Earn", "text": "Collect points with every order." },
+        { "title": "Redeem", "text": "Trade points for money off." }
+      ] },
+      { "type": "table", "heading": "How to Earn", "columns": ["Action", "Points"], "rows": [["Every $1 you spend", "10"], ["Join the newsletter", "100"], ["Write a review", "100"], ["Celebrate a birthday", "1,000"]] },
+      { "type": "table", "heading": "How to Spend", "columns": ["Reward", "Points"], "rows": [["$5 off orders of $25+", "500"], ["$10 off orders of $50+", "1,000"], ["$25 off orders of $100+", "2,500"], ["$50 off orders of $200+", "5,000"]] },
+      { "type": "text", "paragraphs": ["This page shows how the original program works. Points aren't collected in this student demo."] }
+    ]
+  },
+  {
+    "path": "/pages/press",
+    "title": "Appointed In the Press",
+    "description": "Magazines that have featured Appointed.",
+    "intro": "Editors have good taste in notebooks.",
+    "blocks": [
+      { "type": "press" },
+      { "type": "text", "heading": "Press inquiries", "paragraphs": ["Working on a story or a gift guide? We can help with product details, samples, and photos."], "link": { "label": "Send us a message", "to": "/pages/contact" } }
+    ]
+  },
+  {
+    "path": "/pages/appointed-edu",
+    "title": "Appointed EDU",
+    "description": "15% off for students and educators.",
+    "blocks": [
+      { "type": "split", "heading": "15% off for students and educators", "paragraphs": ["Nobody goes through notebooks like a classroom does. The original store gives students and teachers with a .edu email address 15% off every order.", "In this demo, the code WELCOME15 gives the same discount."], "image": "/images/content/edu.svg", "imageAlt": "Appointed notebooks and school supplies", "link": { "label": "Shop notebooks", "to": "/collections/notebooks-journals" } },
+      { "type": "products", "heading": "Classroom Favorites", "handles": ["subject-notebook", "the-notebook", "26-27-weekly-grid-planner", "mildliner-highlighter", "classic-no-2-pencil", "note-taker-keeper"] }
+    ]
+  },
+  {
+    "path": "/pages/sale-info",
+    "title": "Sale & Promotion Information",
+    "description": "Terms for current promotions.",
+    "blocks": [
+      { "type": "table", "heading": "Current promotions", "columns": ["Offer", "How to use it"], "rows": [["15% off your order", "Enter WELCOME15 in your bag or at checkout"], ["Free U.S. standard shipping", "Applied automatically to orders of $75 or more"]] },
+      { "type": "text", "heading": "The small print", "paragraphs": ["One code can be used per order. Codes don't apply to past purchases or to Custom & Volume orders."] }
+    ]
+  },
+  {
+    "path": "/pages/find-your-fit",
+    "title": "Find Your Fit",
+    "description": "Two short quizzes to find your planner and your notebook.",
+    "intro": "The right tools make everything easier. Take a quick quiz to find yours.",
+    "blocks": [
+      { "type": "cards", "items": [
+        { "title": "The Planner Quiz", "text": "Tell us how you plan, and we'll suggest a format.", "image": "/images/content/quiz-planner.svg", "link": { "label": "Find your planner", "to": "/planner-quiz" } },
+        { "title": "The Notebook Quiz", "text": "Lists, sketches, or long notes? There's a notebook for each.", "image": "/images/content/quiz-notebook.svg", "link": { "label": "Find your notebook", "to": "/notebook-quiz" } }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/gift-guide",
+    "title": "The Gift Guide",
+    "description": "Holiday gifts for writers, readers, and list makers.",
+    "eyebrow": "Holiday 2026",
+    "intro": "Small luxuries for the writers, readers, and planners in your life.",
+    "blocks": [
+      { "type": "products", "heading": "Stocking Stuffers", "handles": ["micron-pen", "le-pen-new-colorways", "brass-page-markers", "pocket-note-pad", "adhesive-cube", "delfonics-wood-ballpoint-pen"] },
+      { "type": "split", "heading": "For the one with strong opinions", "paragraphs": ["A digital gift card arrives by email and lets them choose the color."], "image": "/images/home/gift-card.svg", "imageAlt": "Black Appointed gift card tied with a cream ribbon", "link": { "label": "Shop gift cards", "to": "/products/gift-card" } },
+      { "type": "products", "heading": "For the Planner", "collection": "planners" },
+      { "type": "products", "heading": "Sets, Ready to Give", "collection": "sets" },
+      { "type": "faq", "groups": [
+        { "title": "Good to Know", "items": [
+          { "question": "Will the packing slip show prices?", "answer": "No, so you can ship straight to the person you're surprising." },
+          { "question": "Can I personalize a gift?", "answer": "Many notebooks and planners can carry up to three initials. Check the spelling, since monogrammed pieces can't be returned." },
+          { "question": "Do you make corporate gifts?", "answer": "Yes, starting at 50 pieces.", "link": { "label": "Custom & Volume", "to": "/pages/custom-volume" } }
+        ] }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/digital-downloads",
+    "title": "Digital Downloads",
+    "description": "Free planning pages to print at home.",
+    "intro": "Free pages to print at home. Open one, then print it or save it as a PDF.",
+    "blocks": [
+      { "type": "cards", "items": [
+        { "title": "Weekly Planning", "text": "Seven days and a list of priorities.", "link": { "label": "Open", "to": "/printables/weekly-planning" } },
+        { "title": "Daily Planning", "text": "Top three tasks, a schedule, and notes.", "link": { "label": "Open", "to": "/printables/daily-planning" } },
+        { "title": "Meal Planning", "text": "A week of dinners with a grocery list.", "link": { "label": "Open", "to": "/printables/meal-planning" } },
+        { "title": "Project Planning", "text": "Goal, steps, and deadlines on one page.", "link": { "label": "Open", "to": "/printables/project-planning" } }
+      ] }
+    ]
+  },
+  {
+    "path": "/pages/store-locator",
+    "title": "Store Locator",
+    "description": "Find a shop that carries Appointed.",
+    "intro": "These are sample locations made up for this student demo, not real shops.",
+    "blocks": [
+      { "type": "stores", "items": [
+        { "name": "Sample Paper Shop", "city": "Washington", "state": "DC", "kind": "Stationery" },
+        { "name": "Sample Book & Pen", "city": "Brooklyn", "state": "NY", "kind": "Bookstore" },
+        { "name": "Sample Desk Supply", "city": "Albany", "state": "NY", "kind": "Office" },
+        { "name": "Sample Gift House", "city": "Chicago", "state": "IL", "kind": "Gifts" },
+        { "name": "Sample Museum Store", "city": "Philadelphia", "state": "PA", "kind": "Museum shop" },
+        { "name": "Sample Notebook Bar", "city": "Portland", "state": "OR", "kind": "Stationery" },
+        { "name": "Sample Studio Goods", "city": "Los Angeles", "state": "CA", "kind": "Design" },
+        { "name": "Sample Letter Room", "city": "Austin", "state": "TX", "kind": "Stationery" }
+      ] }
+    ]
+  },
+  {
+    "path": "/policies/privacy-policy",
+    "title": "Privacy Policy",
+    "description": "What this student demo stores and where.",
+    "intro": "This is a student project, not the real Appointed store. Please use made-up details.",
+    "blocks": [
+      { "type": "text", "heading": "In your browser", "paragraphs": ["Your bag is saved in your browser. So is your wishlist until you sign in. Clearing your browser data removes both."] },
+      { "type": "text", "heading": "In your account", "paragraphs": ["If you create an account, your name and email are kept in Firebase Authentication. Your bag, wishlist, saved addresses, and demo orders are kept in Cloud Firestore. Security rules let only you read them through the site.", "Product reviews are public: your first name, rating, and text are shown on the product page. You can remove a review at any time from your account."] },
+      { "type": "text", "heading": "Newsletter and messages", "paragraphs": ["Newsletter sign-ups store your email address in Cloud Firestore, but no emails are sent. Contact messages are saved in a file on the computer that runs the project."] },
+      { "type": "text", "heading": "What we never ask for", "paragraphs": ["A real card. The demo payment form accepts only a public test card, and what you type there is not sent or saved anywhere. There are no advertising or analytics trackers on this site."] }
+    ]
+  },
+  {
+    "path": "/policies/terms-of-service",
+    "title": "Terms of Service",
+    "description": "Terms for using this student demo.",
+    "blocks": [
+      { "type": "text", "heading": "A demo, not a shop", "paragraphs": ["This site was built for a university web design course. Nothing is for sale here. Orders are examples: no payment is taken and nothing ships."] },
+      { "type": "text", "heading": "Names and images", "paragraphs": ["The Appointed name and the other brand names belong to their owners and are used here for education only. The pictures were drawn for this project, and some products and brands are invented samples. To shop, please visit the original store."] },
+      { "type": "text", "heading": "Your account", "paragraphs": ["Accounts and saved data may be removed when the project ends. Please don't reuse a password from another site."] }
+    ]
+  },
+  {
+    "path": "/policies/refund-policy",
+    "title": "Return & Refund Policy",
+    "description": "How returns, exchanges, and refunds work in this student demo.",
+    "intro": "This is a student project: nothing ships and no money changes hands. The policy shows how the page would read in a working store.",
+    "blocks": [
+      { "type": "table", "heading": "At a glance", "columns": ["Item", "Can it come back?"], "rows": [
+        ["Unused planners, notebooks, and desk items", "Yes, within 14 days of delivery"],
+        ["Monogrammed pieces", "No, they are made to order"],
+        ["Custom & Volume orders", "No"],
+        ["Digital gift cards", "No"]
+      ] },
+      { "type": "text", "heading": "Starting a return", "paragraphs": ["Find the order number in your account, then send us a note with the items you'd like to return. Please keep them unused and in their original packaging."], "link": { "label": "Get in touch", "to": "/pages/contact" } },
+      { "type": "text", "heading": "Refunds and exchanges", "paragraphs": ["Refunds go back to the original payment method once the return is checked. Shipping costs are not refunded. Unused U.S. orders without a monogram can also be exchanged within 14 days."] },
+      { "type": "text", "heading": "Damaged or wrong items", "paragraphs": ["If something arrives damaged or is not what you ordered, write to us within 14 days of delivery and we will replace it at no cost."] }
+    ]
+  }
+]
