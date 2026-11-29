@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000"><defs>
+<pattern id="w" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1h6M0 4h6" stroke="#fff" stroke-opacity=".1"/><path d="M1 0v6M4 0v6" stroke="#000" stroke-opacity=".12"/></pattern>
+<linearGradient id="h"><stop offset="0" stop-color="#000" stop-opacity=".3"/><stop offset=".07" stop-color="#fff" stop-opacity=".12"/><stop offset=".16" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".12"/></linearGradient>
+<linearGradient id="m"><stop offset="0" stop-color="#000" stop-opacity=".28"/><stop offset=".3" stop-color="#fff" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></linearGradient>
+<linearGradient id="v" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".2"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></linearGradient>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="13"/></filter>
+</defs><g transform="translate(440 560) rotate(-16) scale(1.65)"><ellipse cx="8" cy="120" rx="190" ry="60" fill="#2a211b" opacity=".3" filter="url(#b)"/><path d="M-180 90a180 170 0 0 1 360 0q0 44-180 44T-180 90z" fill="#bfd4c6"/><path d="M-180 90a180 170 0 0 1 360 0q0 44-180 44T-180 90z" fill="url(#m)"/><ellipse cx="-60" cy="-10" rx="50" ry="26" fill="#fff" opacity=".45" transform="rotate(-24 -60 -10)"/></g></svg>
