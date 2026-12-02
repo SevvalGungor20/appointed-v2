@@ -1,0 +1,95 @@
+rules_version = '2';
+
+// Tarayıcıdaki kod değiştirilebilir; veriyi asıl koruyan bu kurallardır.
+// Burada izin verilmeyen her şey yasaktır.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isOwner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+
+    // Zorunlu metin alanı: boş olamaz, sınırsız uzayamaz
+    function isText(value, max) {
+      return value is string && value.size() > 0 && value.size() <= max;
+    }
+
+    // Sepet: yalnızca sahibi okur ve yazar
+    match /carts/{uid} {
+      allow get: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['lines', 'updatedAt'])
+        && request.resource.data.lines is list
+        && request.resource.data.lines.size() <= 100
+        && request.resource.data.updatedAt == request.time;
+    }
+
+    // Yorumlar: herkes okur, üye her ürüne kendi adına tek yorum yazar
+    match /reviews/{id} {
+      allow read: if true;
+      allow create, update: if request.auth != null
+        && request.resource.data.keys().hasOnly(
+          ['productHandle', 'productTitle', 'userId', 'authorName', 'rating', 'text', 'createdAt'])
+        && request.resource.data.userId == request.auth.uid
+        && isText(request.resource.data.productHandle, 100)
+        && id == request.resource.data.productHandle + '_' + request.auth.uid
+        && isText(request.resource.data.productTitle, 200)
+        && isText(request.resource.data.authorName, 60)
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5
+        && isText(request.resource.data.text, 1000)
+        && request.resource.data.text.size() >= 10
+        && request.resource.data.createdAt == request.time;
+      allow delete: if request.auth != null && resource.data.userId == request.auth.uid;
+    }
+
+    // Favoriler: yalnızca sahibi okur ve yazar
+    match /users/{uid} {
+      allow get: if isOwner(uid);
+      allow create, update: if isOwner(uid)
+        && request.resource.data.keys().hasOnly(['wishlist'])
+        && request.resource.data.wishlist is list
+        && request.resource.data.wishlist.size() <= 200;
+
+      // Adres defteri: sahibi ekler, değiştirir ve siler
+      match /addresses/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['firstName', 'lastName', 'address', 'city', 'state', 'zip'])
+          && isText(request.resource.data.firstName, 120)
+          && isText(request.resource.data.lastName, 120)
+          && isText(request.resource.data.address, 120)
+          && isText(request.resource.data.city, 120)
+          && request.resource.data.state.matches('^[A-Z]{2}$')
+          && request.resource.data.zip.matches('^[0-9]{5}(-[0-9]{4})?$');
+      }
+
+      // Siparişler: sahibi ekler ve okur, sonradan kimse değiştiremez veya silemez
+      match /orders/{number} {
+        allow read: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(
+            ['number', 'createdAt', 'customer', 'shippingMethod', 'lines', 'totals'])
+          && request.resource.data.number == number
+          && request.resource.data.createdAt is string
+          && request.resource.data.customer is map
+          && request.resource.data.shippingMethod in ['standard', 'express']
+          && request.resource.data.lines is list
+          && request.resource.data.lines.size() > 0
+          && request.resource.data.lines.size() <= 100
+          && request.resource.data.totals.total is int
+          && request.resource.data.totals.total >= 0;
+      }
+    }
+
+    // Bülten: herkes kendi adresini yazabilir, listeyi siteden kimse okuyamaz
+    match /newsletter/{email} {
+      allow create, update: if request.resource.data.keys().hasOnly(['email', 'createdAt'])
+        && request.resource.data.email == email
+        && email.size() <= 254
+        && email.matches('^[^@/ ]+@[^@/ ]+[.][^@/ ]+$')
+        && request.resource.data.createdAt == request.time;
+    }
+  }
+}
