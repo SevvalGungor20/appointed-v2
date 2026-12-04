@@ -1,0 +1,7 @@
+<!-- CSR sayfalarda (sepet, ödeme, hesap) JavaScript yüklenene kadar görünen ekran -->
+<style>
+  .spa-loading { display: grid; place-items: center; min-height: 100vh; background: #f8f8f8; }
+  .spa-loading span { width: 28px; height: 28px; border: 1.5px solid #dfdfdf; border-top-color: #1a1919; border-radius: 50%; animation: spa-spin 800ms linear infinite; }
+  @keyframes spa-spin { to { transform: rotate(360deg); } }
+</style>
+<div class="spa-loading" role="status" aria-label="Loading"><span></span></div>

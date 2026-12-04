@@ -1,0 +1,167 @@
+/*
+  Tasarım değişkenleri. Değerler appointed.co'da tarayıcıyla ölçüldü.
+  Ücretli yazı tiplerinin yerine Google Fonts karşılıkları kullanılıyor:
+    Austin News Headline (başlık)      -> Newsreader
+    Trade Gothic LH Extended (etiket)  -> Archivo, %125 genişlik
+    Carta Nueva Small (el yazısı)      -> Pinyon Script
+    Cormorant Garamond (gövde)         -> orijinalle aynı
+*/
+:root {
+  --color-bg: #f8f8f8;
+  --color-surface: #eeeeee;
+  --color-white: #ffffff;
+  --color-ink: #1a1919;
+  --color-ink-muted: rgb(26 25 25 / 0.68);
+  --color-espresso: #271b1b;
+  --color-neutral: #595859;
+  --color-widget: #ddd6d3;
+  --color-terracotta: #8a3b2e;
+  --color-border: #dfdfdf;
+
+  --font-heading: 'Newsreader', Georgia, serif;
+  --font-body: 'Cormorant Garamond', Georgia, serif;
+  --font-label: 'Archivo', system-ui, sans-serif;
+  --font-script: 'Pinyon Script', cursive;
+
+  /* Sayfa kenar boşluğu: geniş ekranda soldaki sabit "15% off" sekmesine yer bırakır */
+  --gutter: 52px;
+
+  --ease: ease;
+  --t-quick: 125ms;
+  --t-fast: 200ms;
+  --t-base: 300ms;
+}
+
+@media (max-width: 640px) {
+  :root { --gutter: 20px; }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Pencere açıkken arkadaki sayfa kaymaz; kaydırma çubuğunun yeri korunur */
+html:has(dialog[open]) {
+  overflow: hidden;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.4;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-heading);
+  font-weight: 300;
+  line-height: 1.1;
+}
+
+p,
+ul,
+ol,
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+fieldset {
+  min-width: 0;
+  border: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 3px;
+}
+
+/* Büyük harfli, geniş etiket yazısı: menü, buton, fiyat, rozet */
+.label-text {
+  font-family: var(--font-label);
+  font-stretch: 125%;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Yalnızca ekran okuyucular için */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/*
+  Kaydırınca beliren öğeler (v-reveal, app/plugins/reveal.ts).
+  Azaltılmış hareket istenirse ve yazdırırken hiçbir şey gizlenmez.
+*/
+@media screen and (prefers-reduced-motion: no-preference) {
+  [data-reveal] { opacity: var(--reveal-opacity, 0); translate: var(--reveal-from); }
+  [data-reveal][data-revealed] {
+    opacity: 1;
+    translate: none;
+    transition:
+      opacity var(--reveal-time) ease var(--reveal-delay),
+      translate var(--reveal-time) ease var(--reveal-delay);
+  }
+  [data-reveal='title'] { --reveal-from: 0 25px; --reveal-time: 800ms; }
+  [data-reveal='card'] { --reveal-from: 0 37.5px; --reveal-time: 600ms; }
+  [data-reveal='image'] { --reveal-from: 0 62.5px; --reveal-time: 800ms; }
+  [data-reveal='label'] { --reveal-from: -125px 0; --reveal-time: 800ms; --reveal-opacity: 0.8; }
+  [data-reveal='side'] { --reveal-from: -62.5px 0; --reveal-time: 600ms; }
+}
+
+/* Sayfa geçişi (nuxt.config.ts: pageTransition) */
+.page-enter-active,
+.page-leave-active { transition: opacity var(--t-quick) var(--ease); }
+.page-enter-from,
+.page-leave-to { opacity: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
